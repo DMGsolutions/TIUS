@@ -1,0 +1,32 @@
+# Budget Manager - Quick Start Guide
+
+## How to Run
+1. Double-click "BudgetManager.exe" to start the application
+2. Or use "Launch Budget Manager.bat" for better error handling
+
+## First Use
+1. The application will create a database automatically
+2. Start by adding your first transaction using the "➕ Add" button
+3. Categorize your transactions (Income/Expenses)
+4. Use filters to analyze your data
+5. View charts and statistics
+
+## Features
+- Add, edit, delete transactions
+- Categorize income and expenses  
+- Filter by date and category
+- View charts and statistics
+- Import/Export Excel files
+- Manage custom categories
+
+## Support
+- Check README.md for detailed documentation
+- Make sure all files stay in the same folder
+- The application stores data locally in budget_data.db
+
+## Troubleshooting
+- If the app doesn't start, try running "Launch Budget Manager.bat"
+- Make sure you have all files in the same directory
+- Check that you have the necessary permissions to write files
+
+Enjoy managing your budget! 💰
